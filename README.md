@@ -42,7 +42,7 @@ I’m always eager to learn new technologies, solve problems, and take on challe
 ## 📫 Let's Connect  
 - 💼 **LinkedIn:** [linkedin.com/in/muthulakshmid](https://www.linkedin.com/in/muthulakshmid)  
 - 💻 **GitHub:** [github.com/Muthulakshmi](https://github.com/Muthulakshmi)  
-- ✉️ **Email:** [your-email@example.com](mailto:mmuthulakshmi063@gmail.com)  
+- ✉️ **Email:** [gmail@example.com](mailto:mmuthulakshmi063@gmail.com)  
 
 ---
 
