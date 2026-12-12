@@ -1,5 +1,11 @@
 # 👋 Hey there! I'm Muthulakshmi  
 
+[https://muthulakshmid.github.io/MuthulakshmiD.github.io-portfolio/](url)   - Portfolio
+
+[https://github.com/MuthulakshmiD](url)    - Github
+
+[https://www.linkedin.com/in/muthulakshmid/](url)    - Linkedin
+
 🎓 **CSE Student at Saveetha Engineering College**  
 
 ---
