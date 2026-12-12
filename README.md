@@ -1,10 +1,10 @@
 # 👋 Hey there! I'm Muthulakshmi  
 
-[https://muthulakshmid.github.io/MuthulakshmiD.github.io-portfolio/]([url](https://muthulakshmid.github.io/MuthulakshmiD.github.io-portfolio/))   - Portfolio
+[https://muthulakshmid.github.io/MuthulakshmiD.github.io-portfolio/][url](https://muthulakshmid.github.io/MuthulakshmiD.github.io-portfolio/)   - Portfolio
 
-[https://github.com/MuthulakshmiD]([url](https://github.com/MuthulakshmiD))    - Github
+[https://github.com/MuthulakshmiD][url](https://github.com/MuthulakshmiD)    - Github
 
-[https://www.linkedin.com/in/muthulakshmid/]([url](https://www.linkedin.com/in/muthulakshmid/))    - Linkedin
+[https://www.linkedin.com/in/muthulakshmid/][url](https://www.linkedin.com/in/muthulakshmid/)    - Linkedin
 
 🎓 **CSE Student at Saveetha Engineering College**  
 
